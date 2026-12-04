@@ -1,55 +1,68 @@
-<!DOCTYPE html>
-<html>
-
+﻿<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Login Page</title>
-
-    <style>
-        body {
-            background-image: url(hello.jpg);
-            background-size: cover;
-            min-height: 100vh;
-            background-position: center;
-        }
-
-        .box {
-            background-color: white;
-            border-radius: 25px;
-            margin: 20px;
-            padding: 30px;
-            width: 90%;
-            height: 200px;
-        }
-
-        input {
-            width: 180px;
-            padding: 5px;
-        }
-
-        button {
-            padding: 5px;
-
-        }
-    </style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Six favorite pastimes illustrated with scenes featuring Bart Simpson.">
+    <title>My Favorites</title>
+    <link rel="stylesheet" href="index.css">
 </head>
-
 <body>
+    <main>
+        <header>
+            <p class="eyebrow">A personal collection</p>
+            <h1>My Favorites</h1>
+        </header>
 
-    <div class="box">
-    
-        <h3 style="color: blue; font-family: Tahoma">Login</h3>
+        <div class="cards">
+            <article class="card stargazing">
+                <img src="images/stargazing.jpg" alt="Bart sits on a log beneath a full moon in the forest.">
+                <div class="card-copy">
+                    <h2>Stargazing</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
 
-        <form>
-            Username <br><br>
-            <input type="text"> <br><br>
+            <article class="card park">
+                <img src="images/park-snack.jpg" alt="Bart eats a sandwich on a sunny park bench.">
+                <div class="card-copy">
+                    <h2>Park Picnics</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
 
-            Password <br><br>
-            <input type="password">
-            <button>Login</button> 
-        </form>
-    </div>
+            <article class="card skating">
+                <img src="images/skateboarding.jpg" alt="Bart crouches on a skateboard in midair against a blue sky.">
+                <div class="card-copy">
+                    <h2>Skateboarding</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
 
+            <article class="card travel">
+                <img src="images/road-trip.jpg" alt="Bart sits on top of a camper van under a pink moon in the mountains.">
+                <div class="card-copy">
+                    <h2>Road Trips</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
+
+            <article class="card music">
+                <img src="images/music.jpg" alt="Bart relaxes with headphones and a boombox under a pink moon.">
+                <div class="card-copy">
+                    <h2>Listening to Music</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
+
+            <article class="card gaming">
+                <img src="images/gaming.jpg" alt="Bart wears sunglasses and sits beside BMO on a bench lit in blue.">
+                <div class="card-copy">
+                    <h2>Chilling</h2>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </article>
+        </div>
+    </main>
 </body>
-
 </html>
